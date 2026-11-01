@@ -3,7 +3,6 @@
 ## Author
 - Username: leibk@post.bgu.ac.il
 - Name: Shira Hadad
-- ID: 214489833
 
 ## Project Overview
 This project implements a two-step MapReduce pipeline executed on AWS EMR.
